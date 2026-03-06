@@ -1,8 +1,6 @@
-# Módulo: Cadastro e Autenticação
+# 📝 Feature: Cadastro de Novo Usuário
 
-## 📝 Feature: Cadastro de Novo Usuário
-
-### 📌 Regras de Negócio
+## 📌 Regras de Negócio
 
 **1. Cadastro único por e-mail**
 * Cada e-mail deve ser único no sistema.
@@ -30,7 +28,7 @@
 
 ---
 
-### ⚙️ Requisitos Funcionais (RF)
+## ⚙️ Requisitos Funcionais (RF)
 
 | ID | Descrição | Tipo | Prioridade |
 |---|---|---|---|
@@ -44,7 +42,7 @@
 
 ---
 
-### 📊 Requisitos Não Funcionais (RNF)
+## 📊 Requisitos Não Funcionais (RNF)
 
 | ID | Descrição | Categoria |
 |---|---|---|
@@ -57,7 +55,7 @@
 
 ---
 
-### 💬 Mensagens Esperadas (UX e API)
+## 💬 Mensagens Esperadas (UX e API)
 
 | Código | Tipo | Mensagem (Exemplo do ErroPadraoDTO) |
 |---|---|---|
@@ -70,9 +68,9 @@
 
 ---
 
-## 🔐 Feature: Login e Geração de Token JWT
+# 🔐 Feature: Login e Geração de Token JWT
 
-### 📌 Regras de Negócio
+## 📌 Regras de Negócio
 
 **1. Autenticação (E-mail e Senha):**
 * O usuário deve enviar email e senha (em texto puro) via JSON.
@@ -94,7 +92,7 @@
 
 ---
 
-### ⚙️ Requisitos Funcionais (RF)
+## ⚙️ Requisitos Funcionais (RF)
 
 | ID | Descrição | Tipo | Prioridade |
 |---|---|---|---|
@@ -107,7 +105,7 @@
 
 ---
 
-### 📊 Requisitos Não Funcionais (RNF)
+## 📊 Requisitos Não Funcionais (RNF)
 
 | ID | Descrição | Categoria |
 |---|---|---|
@@ -121,7 +119,7 @@
 
 ---
 
-### 💬 Mensagens Esperadas (UX e API)
+## 💬 Mensagens Esperadas (UX e API)
 
 | Código | Tipo | Mensagem (Exemplo do ErroPadraoDTO) |
 |---|---|---|
