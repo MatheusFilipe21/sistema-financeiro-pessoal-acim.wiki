@@ -189,3 +189,39 @@
 | **400** | Campos Inválidos | ⚠️ "O token e a nova senha são obrigatórios." |
 | **422** | Senha Fraca | ⚠️ "A senha deve ter pelo menos 8 caracteres, uma letra maiúscula, uma minúscula e um número." |
 | **500** | Erro interno | ❌ "Ocorreu um erro no servidor. Tente novamente mais tarde." |
+
+---
+
+# 🖥️ Feature: Estrutura do Dashboard e Controle de Acesso
+
+## 📌 Regras de Negócio
+
+**1. Proteção de Rota (Auth Guard):**
+* O acesso à rota `/dashboard` (e suas filhas) deve ser restrito apenas a usuários com token JWT válido.
+* Tentativas de acesso sem token ou com token expirado devem redirecionar o usuário imediatamente para `/login`.
+
+**2. Layout Responsivo:**
+* O menu lateral (Sidenav) deve exibir os links de navegação.
+* A barra superior (Toolbar) deve exibir o botão de alternar menu (toggle), o nome do sistema ("Sistema Financeiro Pessoal - ACIM") e as ações de usuário (Perfil e Sair).
+* Em dispositivos móveis, o menu deve fechar automaticamente ao clicar em um link.
+
+**3. Logout (Sair):**
+* Ao clicar em "Sair", o sistema deve remover o token armazenado (LocalStorage/SessionStorage) e redirecionar para a tela de Login.
+
+## ⚙️ Requisitos Funcionais (RF)
+
+| ID | Descrição | Tipo | Prioridade |
+|---|---|---|---|
+| **RF21** | O sistema deve implementar um AuthGuard para proteger as rotas do módulo administrativo. | Segurança | Crítica |
+| **RF22** | O sistema deve ter um componente de Layout (DashboardLayout) contendo MatSidenav e MatToolbar. | Frontend | Alta |
+| **RF23** | A Toolbar deve conter o botão "Menu" (esquerda) que expande/recolhe a barra lateral. | Frontend | Alta |
+| **RF24** | A Toolbar deve conter o título "Sistema Financeiro Pessoal - ACIM" logo após o botão de menu. | Frontend | Média |
+| **RF25** | A Toolbar deve conter ícones de "Perfil" e "Sair" alinhados à direita. | Frontend | Alta |
+| **RF26** | O sistema deve implementar a lógica de Logout (limpeza de token e redirecionamento). | Frontend | Alta |
+
+## 📊 Requisitos Não Funcionais (RNF)
+
+| ID | Descrição | Categoria |
+|---|---|---|
+| **RNF19** | O layout deve se adaptar a telas desktop e mobile (Responsividade do Angular Material). | Usabilidade |
+| **RNF20** | O redirecionamento em caso de token inválido deve ser imperceptível (imediato). | Performance |
