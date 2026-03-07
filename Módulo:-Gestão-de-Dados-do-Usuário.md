@@ -47,3 +47,49 @@
 | **400** | Dados Inválidos | ⚠️ "Já existe um usuário com o e-mail informado." |
 | **422** | Validação | ⚠️ "O nome é obrigatório." |
 | **500** | Erro | ❌ "Serviço indisponível no momento." |
+
+---
+
+# 🔒 Feature: Alteração de Senha (Área Logada)
+
+## 📌 Regras de Negócio
+
+**1. Acesso via Menu:**
+* A opção "Segurança" deve estar logo abaixo de "Meus Dados" no menu de perfil.
+
+**2. Verificação de Autoria:**
+* O usuário é obrigado a fornecer a Senha Atual. O backend validará se ela confere antes de permitir a troca.
+
+**3. Política de Senha:**
+* A Nova Senha deve atender aos requisitos de complexidade (Min 8 chars, Maiúscula, Minúscula, Número).
+* A Confirmação de Senha deve ser idêntica à Nova Senha.
+
+**4. Feedback de Segurança:**
+* Os campos de senha devem ser limpos da memória/tela assim que a operação for concluída ou falhar, para evitar exposição acidental.
+
+## ⚙️ Requisitos Funcionais (RF)
+
+| ID | Descrição | Tipo | Prioridade |
+|---|---|---|---|
+| **RF33** | O sistema deve exibir a opção "Segurança" no menu de perfil. | Frontend | Média |
+| **RF34** | O sistema deve abrir um formulário (Dialog) solicitando: Senha Atual, Nova Senha e Confirmar Nova Senha. | Frontend | Alta |
+| **RF35** | O sistema deve validar visualmente a complexidade da nova senha (regex). | Frontend | Alta |
+| **RF36** | O sistema deve bloquear o envio se a Nova Senha e a Confirmação forem diferentes. | Frontend | Alta |
+| **RF37** | O sistema deve enviar a requisição de troca para o backend (`PATCH /usuarios/alterar-senha`). | Integração | Crítica |
+| **RF38** | O sistema deve exibir erro específico caso a "Senha Atual" informada esteja incorreta. | Frontend | Alta |
+
+## 📊 Requisitos Não Funcionais (RNF)
+
+| ID | Descrição | Categoria |
+|---|---|---|
+| **RNF22** | O endpoint de alteração de senha deve responder em menos de 1 segundo para boa UX. | Performance |
+| **RNF23** | As senhas não devem ser logadas no console do navegador em hipótese alguma. | Segurança |
+
+## 💬 Mensagens Esperadas (UX e API)
+
+| Código | Tipo | Mensagem (Exemplo) |
+|---|---|---|
+| **200/204** | Sucesso | ✅ "Senha alterada com sucesso." |
+| **400/401** | Erro Credencial | ⚠️ "A senha atual está incorreta." |
+| **400** | Divergência | ⚠️ "As senhas não conferem." |
+| **422** | Senha Fraca | ⚠️ "A nova senha deve ter letras maiúsculas, minúsculas e números." |
