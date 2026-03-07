@@ -127,3 +127,65 @@
 | **400** | Erro de Validação | ⚠️ "O campo 'email' é obrigatório." (Se o JSON vier vazio) |
 | **401** | Não Autorizado | ⚠️ "E-mail ou senha inválidos." (Erro de autenticação) |
 | **500** | Erro interno | ❌ "Ocorreu um erro no servidor. Tente novamente mais tarde." |
+
+---
+
+## 🔑 Feature: Recuperação e Redefinição de Senha
+
+### 📌 Regras de Negócio
+
+**1. Proteção contra Enumeração (Esqueci Senha):**
+* Ao solicitar a recuperação, o sistema deve retornar `HTTP 200 (OK)` independentemente de o e-mail existir ou não na base.
+* Isso impede que atacantes descubram quais e-mails estão cadastrados no sistema.
+
+**2. Token de Uso Único (Stateless):**
+* O link de recuperação deve conter um token JWT de curta duração (ex: 1 hora).
+* Este token deve ser assinado usando a senha atual (hash) do usuário como parte da chave secreta. Isso garante que, assim que a senha for alterada, o token se torne inválido automaticamente (pois o hash mudou), sem necessidade de armazenamento no banco de dados.
+
+**3. Envio de E-mail:**
+* Se o usuário existir, o sistema deve enviar (ou simular logs em ambiente DEV) um e-mail contendo o link para o frontend com o token (ex: `/redefinir-senha?token=xyz`).
+
+**4. Validação da Nova Senha:**
+* A nova senha deve respeitar as mesmas regras de complexidade do cadastro: mínimo 8 caracteres, contendo letras maiúsculas, minúsculas e números.
+
+**5. Redefinição e Invalidação:**
+* Ao receber um token válido e uma nova senha válida, o sistema deve atualizar a senha no banco (gerando um novo hash BCrypt). Isso invalidará automaticamente o token usado e quaisquer outros tokens de recuperação gerados anteriormente para este usuário.
+
+---
+
+### ⚙️ Requisitos Funcionais (RF)
+
+| ID | Descrição | Tipo | Prioridade |
+|---|---|---|---|
+| **RF14** | O sistema deve expor um endpoint `POST /autenticacao/esqueci-senha` que recebe um JSON com o e-mail. | Técnico | Alta |
+| **RF15** | O sistema deve expor um endpoint `POST /autenticacao/redefinir-senha` que recebe um JSON com o token e a nova senha. | Técnico | Alta |
+| **RF16** | O sistema deve gerar um Token JWT "Stateless" para recuperação, utilizando o hash da senha atual do usuário na assinatura. | Funcional | Crítica |
+| **RF17** | O sistema deve enviar um e-mail (ou logar no console em DEV) com o link de recuperação se o usuário for encontrado. | Funcional | Alta |
+| **RF18** | O sistema deve validar a complexidade da nova senha antes de efetuar a troca. | Funcional | Alta |
+| **RF19** | O endpoint de redefinição deve validar a assinatura do token usando o hash atual do usuário no banco. | Funcional | Crítica |
+| **RF20** | O sistema deve atualizar a senha do usuário com hash BCrypt em caso de sucesso. | Funcional | Crítica |
+
+---
+
+### 📊 Requisitos Não Funcionais (RNF)
+
+| ID | Descrição | Categoria |
+|---|---|---|
+| **RNF14** | O token de recuperação deve ter um tempo de expiração curto (ex: 1 hora). | Segurança |
+| **RNF15** | O mecanismo de token deve ser Stateless (sem persistência de token no banco de dados). | Arquitetura |
+| **RNF16** | O envio de e-mail deve ser assíncrono ou rápido o suficiente para não travar a requisição HTTP por mais de 2 segundos. | Performance |
+| **RNF17** | Os endpoints devem ser documentados no Swagger. | Qualidade |
+| **RNF18** | A cobertura de teste da funcionalidade deve ser de no mínimo 80% (verificado via JaCoCo). | Qualidade |
+
+---
+
+### 💬 Mensagens Esperadas (UX e API)
+
+| Código | Tipo | Mensagem (Exemplo do ErroPadraoDTO) |
+|---|---|---|
+| **200** | Solicitação Enviada | ✅ "Se o e-mail estiver cadastrado, você receberá um link de recuperação em instantes." |
+| **200** | Senha Alterada | ✅ "Sua senha foi redefinida com sucesso." |
+| **400** | Token Inválido | ⚠️ "O link de recuperação é inválido ou expirou. Solicite um novo." (Se a assinatura falhar) |
+| **400** | Campos Inválidos | ⚠️ "O token e a nova senha são obrigatórios." |
+| **422** | Senha Fraca | ⚠️ "A senha deve ter pelo menos 8 caracteres, uma letra maiúscula, uma minúscula e um número." |
+| **500** | Erro interno | ❌ "Ocorreu um erro no servidor. Tente novamente mais tarde." |
