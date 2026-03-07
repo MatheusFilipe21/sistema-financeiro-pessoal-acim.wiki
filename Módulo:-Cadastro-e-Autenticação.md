@@ -130,9 +130,9 @@
 
 ---
 
-## 🔑 Feature: Recuperação e Redefinição de Senha
+# 🔑 Feature: Recuperação e Redefinição de Senha
 
-### 📌 Regras de Negócio
+## 📌 Regras de Negócio
 
 **1. Proteção contra Enumeração (Esqueci Senha):**
 * Ao solicitar a recuperação, o sistema deve retornar `HTTP 200 (OK)` independentemente de o e-mail existir ou não na base.
@@ -153,7 +153,7 @@
 
 ---
 
-### ⚙️ Requisitos Funcionais (RF)
+## ⚙️ Requisitos Funcionais (RF)
 
 | ID | Descrição | Tipo | Prioridade |
 |---|---|---|---|
@@ -167,7 +167,7 @@
 
 ---
 
-### 📊 Requisitos Não Funcionais (RNF)
+## 📊 Requisitos Não Funcionais (RNF)
 
 | ID | Descrição | Categoria |
 |---|---|---|
@@ -179,7 +179,7 @@
 
 ---
 
-### 💬 Mensagens Esperadas (UX e API)
+## 💬 Mensagens Esperadas (UX e API)
 
 | Código | Tipo | Mensagem (Exemplo do ErroPadraoDTO) |
 |---|---|---|
