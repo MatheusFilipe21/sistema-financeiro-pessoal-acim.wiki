@@ -18,4 +18,4 @@
 * [Estrutura do Dashboard e Controle de Acesso](./Testes:-Estrutura-do-Dashboard-e-Controle-de-Acesso)
 
 ### 🛠️ Arquitetura e UI
-* [Componentes Base](./Arquitetura-UI:-Componentes-Base)
+* [Componentes Base](./Arquitetura‐UI:-Componentes-Base)
