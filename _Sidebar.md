@@ -16,7 +16,6 @@
 * [Recuperação de Senha](./Testes:-Recuperação-de-Senha)
 * [Redefinição de Senha](./Testes:-Redefinição-de-Senha)
 * [Estrutura do Dashboard e Controle de Acesso](./Testes:-Estrutura-do-Dashboard-e-Controle-de-Acesso)
-* [Gestão de Pessoas](./Testes:-Gestão-de-Pessoas)
 
 ### 🛠️ Arquitetura e UI
 * [Componentes Base](./Arquitetura-UI:-Componentes-Base)
