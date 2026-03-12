@@ -1,3 +1,8 @@
+# 📖 Módulo: Gestão de Dados do Usuário
+> **Objetivo:** Permitir que o usuário gerencie seu próprio perfil, visualizando e atualizando suas informações pessoais, configurações de conta e preferências do sistema.
+
+---
+
 # 👤 Feature: Gestão de Dados do Usuário (Meus Dados)
 
 ## 📌 Regras de Negócio
