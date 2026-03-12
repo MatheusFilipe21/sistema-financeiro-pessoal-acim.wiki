@@ -1,3 +1,8 @@
+# 📖 Módulo: Gestão de Pessoas
+> **Objetivo:** Gerenciar o cadastro e a manutenção de pessoas atreladas às movimentações financeiras, facilitando a identificação de quem pagou ou recebeu determinado valor.
+
+---
+
 # 👥 Feature: Gestão de Pessoas
 
 ## 📌 Regras de Negócio
