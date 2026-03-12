@@ -7,6 +7,7 @@
 * [Componentes Base](./Arquitetura‐UI:-Componentes-Base)
 
 ### 📚 Módulos do Sistema
+* [Template](./Módulo:-Template)
 * [Cadastro e Autenticação](./Módulo:-Cadastro-e-Autenticação)
 * [Gestão de Pessoas](./Módulo:-Gestão-de-Pessoas)
 * [Gestão de Contas](./Módulo:-Gestão-de-Contas)
