@@ -1,4 +1,4 @@
-# 🎓 Treinamento Backend: Módulo 1 - A Jornada do Dado
+# 🎓 Módulo 1 - A Jornada do Dado
 
 Bem-vindo ao desenvolvimento backend do **SFP-ACIM**. Este guia foi criado para iniciantes entenderem como a informação viaja desde a requisição do usuário até o banco de dados. 
 
@@ -85,7 +85,7 @@ No Spring Boot, trabalhamos com **camadas**. Cada uma tem uma responsabilidade �
 
 ---
 
-# 🎓 Treinamento Backend: Módulo 2 - Guia de Execução (O Passo a Passo)
+# 🎓 Módulo 2 - Guia de Execução (O Passo a Passo)
 
 Este módulo é o seu "mapa de navegação". Sempre que receber uma nova tarefa no backend (como criar a gestão de Categorias ou Transações), siga rigorosamente esta ordem de construção. Usaremos a funcionalidade **Pessoa** como nosso gabarito oficial de comparação.
 
