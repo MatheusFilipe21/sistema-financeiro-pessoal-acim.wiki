@@ -1,3 +1,8 @@
+# 📖 Módulo: Gestão de Contas
+> **Objetivo:** Controlar as diferentes contas bancárias, carteiras físicas ou contas de investimento do usuário, permitindo o acompanhamento de saldos de forma centralizada.
+
+---
+
 # 🏦 Feature: Gestão de Contas
 
 ## 📌 Regras de Negócio
