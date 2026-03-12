@@ -16,7 +16,7 @@ Antes de iniciar qualquer tarefa, é obrigatório ler nossa estratégia de branc
 
 O **SFP-ACIM** é um monorepo modular projetado para controle total de finanças. Nossa estrutura é baseada em três pilares:
 
-1.  **Backend (Java 21 / Spring Boot 3):** API robusta que gerencia as regras de transações, cálculos de saldo e persistência em PostgreSQL 18.
+1.  **Backend (Java 25 / Spring Boot 4):** API robusta que gerencia as regras de transações, cálculos de saldo e persistência em PostgreSQL 18.
 2.  **Frontend (Angular v20):** Interface moderna e reativa, focada na experiência do usuário e dashboard financeiro.
 3.  **Qualidade (Pirâmide de Testes):** Cobertura total desde JUnit (unitários) até Selenium/Behave com Python (E2E), garantindo que as regras de negócio financeiras nunca quebrem.
 
