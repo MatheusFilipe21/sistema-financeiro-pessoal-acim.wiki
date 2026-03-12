@@ -1,3 +1,8 @@
+# 📖 Módulo: Gestão de Transações Financeiras
+> **Objetivo:** Registrar, editar e acompanhar todas as movimentações de dinheiro do usuário (entradas e saídas), sendo o coração do controle financeiro do sistema.
+
+---
+
 # 💸 Feature: Gestão de Transações Financeiras
 
 ## 📌 Regras de Negócio
