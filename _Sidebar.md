@@ -1,7 +1,8 @@
 ### 🏠 Geral
 * [Página Inicial](./Home)
-* [Workflow de Desenvolvimento](./Workflow-de-Desenvolvimento) 🚀
-* [Treinamento Backend](./Treinamento-Backend) 🎓
+* [Glossário](./Glossário)
+* [Workflow de Desenvolvimento](./Workflow-de-Desenvolvimento)
+* [Treinamento Backend](./Treinamento-Backend)
 
 ### 🛠️ Arquitetura e UI
 * [Componentes Base](./Arquitetura‐UI:-Componentes-Base)
