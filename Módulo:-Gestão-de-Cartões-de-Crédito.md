@@ -1,3 +1,6 @@
+# 📖 Módulo: Gestão de Cartões de Crédito
+> **Objetivo:** Controlar os cartões de crédito do usuário, permitindo a gestão de limites, datas de vencimento, dias de fechamento e o acompanhamento das faturas e despesas atreladas a cada cartão.
+
 # 💳 Feature: Gestão de Cartões de Crédito
 
 ## 📌 Regras de Negócio
