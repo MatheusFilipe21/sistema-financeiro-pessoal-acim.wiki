@@ -1,3 +1,8 @@
+# 📖 Módulo: Gestão de Categorias
+> **Objetivo:** Classificar e organizar as receitas e despesas em categorias personalizadas, facilitando a geração de relatórios e a análise do comportamento financeiro.
+
+---
+
 # 🏷️ Feature: Gestão de Categorias
 
 ## 📌 Regras de Negócio
