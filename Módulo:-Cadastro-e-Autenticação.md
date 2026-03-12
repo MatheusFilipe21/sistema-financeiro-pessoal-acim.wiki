@@ -1,3 +1,8 @@
+# 📖 Módulo: Cadastro e Autenticação
+> **Objetivo:** Gerenciar a entrada, registro e segurança dos usuários na plataforma, garantindo o acesso protegido às informações financeiras.
+
+---
+
 # 📝 Feature: Cadastro de Novo Usuário
 
 ## 📌 Regras de Negócio
