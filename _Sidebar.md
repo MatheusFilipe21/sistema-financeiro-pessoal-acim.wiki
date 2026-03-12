@@ -16,6 +16,7 @@
 * [Gestão de Cartões de Crédito](./Módulo:-Gestão-de-Cartões-de-Crédito)
 
 ### 🧪 Documentação de Testes
+* [Template](./Testes:-Template)
 * [Cadastro de Novo Usuário](./Testes:-Cadastro-de-Novo-Usuário)
 * [Login do Usuário](./Testes:-Login-do-Usuário)
 * [Recuperação de Senha](./Testes:-Recuperação-de-Senha)
