@@ -2,8 +2,10 @@
 * [Página Inicial](./Home)
 * [Glossário](./Glossário)
 * [Workflow de Desenvolvimento](./Workflow-de-Desenvolvimento)
-* [Treinamento Geral](./Treinamento-Geral)
-* [Treinamento Backend](./Treinamento-Backend)
+
+### 🎓 Treinamentos
+* [Geral](./Treinamento-Geral)
+* [Backend](./Treinamento-Backend)
 
 ### 🛠️ Arquitetura e UI
 * [Componentes Base](./Arquitetura‐UI:-Componentes-Base)
