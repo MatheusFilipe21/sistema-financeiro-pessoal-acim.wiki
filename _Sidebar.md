@@ -5,7 +5,8 @@
 
 ### 🎓 Treinamentos
 * [Geral](./Treinamento-Geral)
-* [Backend](./Treinamento-Backend)
+* [Back-end](./Treinamento-Backend)
+* [Front-end](./Treinamento-Backend)
 
 ### 🛠️ Arquitetura e UI
 * [Componentes Base](./Arquitetura‐UI:-Componentes-Base)
